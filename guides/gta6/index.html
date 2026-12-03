@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Every way to rob or steal in GTA 6 story mode, and the best proven way to do each one.">
+<title>GTA 6 Robbery Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Righteous&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday reference used mid-game, night-drive energy but clean to read
+   IDEA a Vice City sunset strip at night: neon signage over a dark boulevard guide
+   PICTURE sunset-and-palms hero carrying the live money ranking of every job as neon range bars
+   COLOUR night #120a1f ground, ink #f4ecff, hot pink #ff3d9a, teal #22e4d0, sunset orange #ffb347
+   TYPE Righteous display + Inter text
+   LAYOUT laptop: hero band (title+search left, ranking right) then sidebar contents + guide; phone: title, ranking, sticky search bar, guide */
+:root{color-scheme:dark;--bg:#120a1f;--panel:#1c1130;--panel2:#24163d;--ink:#f4ecff;--mute:#b9a8d6;--pink:#ff3d9a;--teal:#22e4d0;--sun:#ffb347;--line:#3a2860}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:var(--teal)}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{position:relative;overflow:hidden;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.5rem);padding-bottom:2rem}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,56px);max-width:1240px;margin:0 auto;align-items:end}
+h1{font:400 clamp(36px,5.2vw,58px)/1.02 Righteous,sans-serif;letter-spacing:-.01em;margin:0 0 14px;color:#fff;text-shadow:0 0 18px rgba(255,61,154,.75),0 0 2px #fff}
+.lede{font-size:17px;color:#f6e7ff;max-width:34em;margin:0 0 18px;text-shadow:0 1px 6px #120a1f}
+.rank{background:rgba(18,10,31,.78);border:1px solid rgba(255,61,154,.45);border-radius:14px;padding:16px 18px;backdrop-filter:blur(6px)}
+.rank h2{font:400 20px Righteous,sans-serif;margin:0 0 10px;color:var(--sun)}
+.row{display:grid;grid-template-columns:minmax(8.5em,1.1fr) minmax(0,2fr) auto;gap:10px;align-items:center;padding:5px 0;border-top:1px solid rgba(255,255,255,.06);text-decoration:none;color:var(--ink);font-size:14px}
+.row:hover .lab{color:var(--teal)}
+.track{position:relative;height:10px;background:rgba(255,255,255,.07);border-radius:5px}
+.bar{position:absolute;top:0;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--pink),var(--sun));box-shadow:0 0 10px rgba(255,61,154,.6)}
+.val{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--teal);color:var(--ink);background:rgba(18,10,31,.6);padding:8px 12px;border-radius:999px;font-size:14px;text-decoration:none;min-height:40px;display:inline-flex;align-items:center}
+.chip:hover,.chip:focus-visible{background:var(--teal);color:#120a1f;outline:none}
+.bar2{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:rgba(18,10,31,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
+.bar2 .in{max-width:1240px;margin:0 auto;display:flex;gap:10px;align-items:center;padding-block:10px}
+.bar2 input{flex:1;font:16px Inter,sans-serif;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+.bar2 input:focus{outline:2px solid var(--pink);border-color:transparent}
+.btn{font:600 14px Inter,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:0 14px;min-height:44px;cursor:pointer;white-space:nowrap}
+.btn:hover{border-color:var(--teal)}
+#count{font-size:13px;color:var(--mute);white-space:nowrap}
+.wrap{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px;padding-block:28px 80px}
+nav.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;font-size:14px;padding-right:6px}
+.toc a{display:block;color:var(--mute);text-decoration:none;padding:4px 0 4px 10px;border-left:2px solid transparent}
+.toc a.h2{color:var(--ink);font-weight:600;margin-top:10px;border-left-color:var(--line)}
+.toc a.h3{padding-left:22px;font-size:13px}
+.toc a:hover,.toc a.on{color:var(--teal);border-left-color:var(--teal)}
+#content h2{font:400 clamp(26px,3.4vw,36px)/1.1 Righteous,sans-serif;color:#fff;margin:44px 0 12px;padding:10px 0;border-bottom:2px solid var(--pink);cursor:pointer;display:flex;justify-content:space-between;gap:12px;text-shadow:0 0 12px rgba(255,61,154,.5)}
+#content h2::after{content:"–";color:var(--pink)}
+#content section.closed h2::after{content:"+"}
+#content section.closed>.body{display:none}
+#content h3{font:600 20px/1.3 Inter,sans-serif;color:var(--teal);margin:30px 0 10px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.prog{font-size:13px;font-weight:600;color:#120a1f;background:var(--sun);border-radius:999px;padding:2px 10px;white-space:nowrap}
+#content p,#content li{max-width:72ch}
+#content strong{color:#fff}
+#content code{background:var(--panel2);padding:1px 5px;border-radius:4px}
+#content blockquote{margin:16px 0;padding:12px 16px;background:var(--panel);border-left:3px solid var(--sun);border-radius:6px}
+#content ul,#content ol{padding-left:1.3em}
+#content li{margin:4px 0}
+.warn{background:rgba(255,61,154,.1);border-radius:6px;padding:2px 6px}
+.scroll{overflow-x:auto;margin:14px 0;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{background:var(--panel2);color:var(--sun);text-align:left;font-weight:600;position:sticky;top:0}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+tr.done td{opacity:.45}
+tr.done td:not(.ck){text-decoration:line-through}
+td.ck,th.ck{width:44px;text-align:center}
+td.ck input{width:22px;height:22px;accent-color:var(--pink);cursor:pointer}
+mark{background:var(--sun);color:#120a1f;border-radius:3px;padding:0 2px}
+.empty{padding:40px 0;color:var(--mute)}
+.load{padding:40px 0;color:var(--mute)}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding-block:20px 40px;max-width:1240px;margin:0 auto}
+#tocBtn{display:none}
+@media(max-width:900px){.hgrid{grid-template-columns:minmax(0,1fr)}.wrap{grid-template-columns:minmax(0,1fr)}nav.toc{display:none;position:fixed;inset:64px 0 0 0;max-height:none;background:var(--bg);z-index:4;padding:10px max(5vw,16px) 40px}nav.toc.open{display:block}#tocBtn{display:inline-block}}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;margin-inline:calc(-1*max(5vw,16px));padding-inline:max(5vw,16px)}.chip{white-space:nowrap;flex:none}table{font-size:13px}th,td{padding:6px 5px}.row{grid-template-columns:minmax(7em,1fr) minmax(0,1.3fr) auto}#count{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+
+<header class="hero gut">
+  <svg id="sky" aria-hidden="true"></svg>
+  <div class="hgrid">
+    <div>
+      <a href="../" style="display:inline-block;margin-bottom:10px;color:var(--teal);font-size:14px;text-decoration:none">← All guides · S.P.A.R.K. Labs</a>
+      <h1>GTA 6 Robbery Guide</h1>
+      <p class="lede">Every way to rob or steal in Leonida, and the best proven way to pull each one off. Xbox buttons throughout, from 8 research runs of post-launch guides and player reports (Nov 19 – Dec 3, 2026).</p>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="rank">
+      <h2>What pays most</h2><p style="margin:-6px 0 8px;font-size:13px;color:var(--mute)">Typical take per job. Tap a row to jump to it.</p>
+      <div id="rank"></div>
+    </div>
+  </div>
+</header>
+
+<div class="bar2 gut">
+  <div class="in">
+    <button class="btn" id="tocBtn" aria-expanded="false">Contents</button>
+    <input id="q" type="search" placeholder="Search: safe code, Brooks Boatworks, winch…" aria-label="Search the guide">
+    <span id="count"></span>
+    <button class="btn" id="fold">Collapse all</button>
+  </div>
+</div>
+
+<div class="wrap gut">
+  <nav class="toc" id="toc" aria-label="Contents"></nav>
+  <main id="content"><p class="load" id="load">Loading the guide…</p></main>
+</div>
+<footer class="gut">Checklist ticks are saved on this device only. Built by Claude, directed by 0v3rR1d3. Info flagged "single-source" or "disputed" is unconfirmed; section 9 lists what nobody has verified yet. Fan-made guide, not affiliated with Rockstar Games.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
+<script>
+{
+const RANK=[
+ ["Bank vault + van (duo)",90,218,"5.2"],["Hideout standout cars",15,33,"7.3"],["Small banks",10,45,"5.1"],["Jewelry stores",10,25,"4.4"],["Gang hideouts",10,42,"6.1"],["Randy's Wish List",7,31,"7.4"],["Armored trucks",10,22,"5.3"],["Payday Loans",10,17,"4.5"],["Towable ATMs",7,13,"5.4"],["Pay 'n' Spray sales",2.5,4,"7.1"],["House burglary",0.55,3.5,"8.1"],["Stick-ups & shops",0.1,2,"4.1"]];
+const MAX=Math.sqrt(220),sc=v=>Math.sqrt(v)/MAX*100;
+const fmt=v=>v<1?"$"+Math.round(v*1000):"$"+v+"k";
+document.getElementById('rank').innerHTML=RANK.map(([l,a,b,s])=>`<a class="row" href="#s-${s.replace('.','-')}"><span class="lab">${l}</span><span class="track"><span class="bar" style="left:${sc(a)}%;width:${Math.max(sc(b)-sc(a),1.6)}%"></span></span><span class="val">${fmt(a)}–${fmt(b)}</span></a>`).join('');
+
+const sky=document.getElementById('sky');
+const drawSky=()=>{const W=sky.clientWidth,H=sky.clientHeight;if(!W)return;
+ let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+ const sunR=Math.min(W,H)*0.32,cx=W*0.22,cy=H*0.62;
+ let stripes='';for(let i=0;i<7;i++){const y=cy+sunR*(0.12+i*0.13);stripes+=`<rect x="${cx-sunR}" y="${y}" width="${sunR*2}" height="${3+i*1.6}" fill="#2a1036"/>`}
+ let stars='';for(let i=0;i<60;i++)stars+=`<circle cx="${r()*W}" cy="${r()*H*0.45}" r="${r()*1.3+.3}" fill="#fff" opacity="${r()*.6+.2}"/>`;
+ const palm=(x,h,flip)=>{const top=H-h;let f='';for(let k=0;k<7;k++){const a=(-160+k*25)*Math.PI/180,L=h*0.32;f+=`<path d="M${x} ${top} q ${Math.cos(a)*L*0.5} ${Math.sin(a)*L*0.5-h*0.06} ${Math.cos(a)*L} ${Math.sin(a)*L+h*0.05}" stroke="#0b0614" stroke-width="${h*0.028}" fill="none" stroke-linecap="round"/>`}
+  return `<path d="M${x-h*0.03} ${H} Q ${x+(flip?-1:1)*h*0.12} ${H-h*0.5} ${x} ${top}" stroke="#0b0614" stroke-width="${h*0.035}" fill="none"/>${f}`};
+ let grid='';const hz=H*0.8;for(let i=0;i<9;i++){const y=hz+(H-hz)*Math.pow(i/8,1.8);grid+=`<line x1="0" x2="${W}" y1="${y}" y2="${y}" stroke="#ff3d9a" stroke-opacity=".35"/>`}
+ for(let i=-10;i<=10;i++){grid+=`<line x1="${W/2+i*W*0.04}" y1="${hz}" x2="${W/2+i*W*0.25}" y2="${H}" stroke="#ff3d9a" stroke-opacity=".25"/>`}
+ sky.innerHTML=`<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120a1f"/><stop offset=".45" stop-color="#3b1259"/><stop offset=".72" stop-color="#b8306f"/><stop offset=".8" stop-color="#ff7a59"/><stop offset=".8" stop-color="#1a0b2a"/><stop offset="1" stop-color="#120a1f"/></linearGradient><linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe066"/><stop offset="1" stop-color="#ff3d9a"/></linearGradient><clipPath id="hz"><rect width="${W}" height="${hz}"/></clipPath></defs><rect width="${W}" height="${H}" fill="url(#g)"/>${stars}<g clip-path="url(#hz)"><circle cx="${cx}" cy="${cy}" r="${sunR}" fill="url(#sun)"/>${stripes}</g>${grid}${palm(W*0.06,H*0.85,0)}${palm(W*0.4,H*0.55,1)}${palm(W*0.97,H*0.95,1)}<rect width="${W}" height="${H}" fill="#120a1f" opacity=".25"/>`};
+const skyRO=new ResizeObserver(drawSky);skyRO.observe(sky);
+
+const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const store={get(k){try{return JSON.parse(localStorage.getItem('gta6rob')||'{}')[k]}catch(e){return undefined}},set(k,v){try{const o=JSON.parse(localStorage.getItem('gta6rob')||'{}');if(v)o[k]=1;else delete o[k];localStorage.setItem('gta6rob',JSON.stringify(o))}catch(e){}}};
+const SHORT={'s-0':'Quick start','s-1':'Rules','s-2':'Tools & unlocks','s-3':'Selling','s-4':'Stores & jewelry','s-5':'Banks & vaults','s-6':'Gang hideouts','s-7':'Cars','s-8':'Houses & loot','s-9':'Unconfirmed'};
+const CHECK=['4.3','4.4','4.5','5.1','5.2','6.1','6.2','7.3','7.4','7.5'];
+const content=document.getElementById('content');
+
+fetch('guide.md').then(r=>{if(!r.ok)throw new Error(r.status);return r.text()}).then(md=>{
+ md=md.slice(md.indexOf('## 0. Quick Start'));
+ const tmp=document.createElement('div');tmp.innerHTML=marked.parse(md);
+ // group into sections by h2 and subs by h3
+ const out=document.createElement('div');let sec=null,body=null,sub=null;
+ [...tmp.childNodes].forEach(n=>{
+  if(n.nodeName==='H2'){sec=document.createElement('section');const num=(n.textContent.match(/^(\d+)\./)||[])[1];sec.id='s-'+num;sec.appendChild(n);body=document.createElement('div');body.className='body';sec.appendChild(body);out.appendChild(sec);sub=null;return}
+  if(!body)return;
+  if(n.nodeName==='H3'){sub=document.createElement('div');sub.className='sub';const num=(n.textContent.match(/^(\d+\.\d+)/)||[])[1];sub.id=num?'s-'+num.replace('.','-'):slug(n.textContent);sub.dataset.num=num||'';sub.appendChild(n);body.appendChild(sub);return}
+  (sub||body).appendChild(n)});
+ content.innerHTML='';content.appendChild(out);
+ content.querySelectorAll('table').forEach(t=>{const w=document.createElement('div');w.className='scroll';t.parentNode.insertBefore(w,t);w.appendChild(t)});
+ content.querySelectorAll('p,li').forEach(el=>{if(el.textContent.includes('⚠')&&!el.querySelector('li'))el.classList.add('warn')});
+ // checklists
+ content.querySelectorAll('.sub').forEach(sub=>{if(!CHECK.includes(sub.dataset.num))return;
+  sub.querySelectorAll('table').forEach(t=>{const hr=t.querySelector('thead tr');if(!hr)return;hr.insertAdjacentHTML('afterbegin','<th class="ck">Done</th>');
+   t.querySelectorAll('tbody tr').forEach(tr=>{const key=sub.id+'|'+tr.cells[0].textContent.trim();const td=document.createElement('td');td.className='ck';const cb=document.createElement('input');cb.type='checkbox';cb.setAttribute('aria-label','Done: '+tr.cells[0].textContent.trim());cb.checked=!!store.get(key);tr.classList.toggle('done',cb.checked);cb.onchange=()=>{store.set(key,cb.checked);tr.classList.toggle('done',cb.checked);prog(sub)};td.appendChild(cb);tr.insertBefore(td,tr.firstChild)})});
+  const p=document.createElement('span');p.className='prog';sub.querySelector('h3').appendChild(p);prog(sub)});
+ // toc + chips
+ const toc=document.getElementById('toc');let th='',ch='';
+ content.querySelectorAll('section').forEach(s=>{const h=s.querySelector('h2').textContent;th+=`<a class="h2" href="#${s.id}">${h}</a>`;ch+=`<a class="chip" href="#${s.id}">${SHORT[s.id]||h.replace(/^\d+\.\s*/,'')}</a>`;
+  s.querySelectorAll('.sub').forEach(u=>{th+=`<a class="h3" href="#${u.id}">${u.querySelector('h3').firstChild.textContent}</a>`})});
+ toc.innerHTML=th;document.getElementById('chips').innerHTML=ch;
+ content.querySelectorAll('section h2').forEach(h=>h.onclick=()=>h.parentNode.classList.toggle('closed'));
+ window.addEventListener('hashchange',openHash);openHash();spy();
+}).catch(e=>{content.innerHTML='<p class="empty">The guide text couldn\'t load ('+String(e.message).replace(/[<>&]/g,'')+'). Reload the page to try again.</p>'});
+
+function prog(sub){const all=sub.querySelectorAll('td.ck input'),d=[...all].filter(c=>c.checked).length;const p=sub.querySelector('.prog');if(p)p.textContent=d+'/'+all.length+' done'}
+function openHash(){const id=location.hash.slice(1);if(!id)return;const el=document.getElementById(id);if(!el)return;const s=el.closest('section');if(s)s.classList.remove('closed');el.scrollIntoView();closeToc()}
+const toc=document.getElementById('toc'),tb=document.getElementById('tocBtn');
+function closeToc(){toc.classList.remove('open');tb.setAttribute('aria-expanded','false')}
+tb.onclick=()=>{const o=toc.classList.toggle('open');tb.setAttribute('aria-expanded',o)};
+toc.addEventListener('click',e=>{if(e.target.closest('a'))closeToc()});
+let allOpen=true;document.getElementById('fold').onclick=e=>{allOpen=!allOpen;content.querySelectorAll('section').forEach(s=>s.classList.toggle('closed',!allOpen));e.target.textContent=allOpen?'Collapse all':'Expand all'};
+function spy(){const links=[...toc.querySelectorAll('a')];const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}})},{rootMargin:'-80px 0px -70% 0px'});content.querySelectorAll('section,.sub').forEach(el=>io.observe(el))}
+
+// search
+const q=document.getElementById('q'),count=document.getElementById('count');let timer;
+function unmark(){content.querySelectorAll('mark').forEach(m=>m.replaceWith(m.textContent));content.normalize()}
+function search(){unmark();const v=q.value.trim().toLowerCase();const subs=[...content.querySelectorAll('.sub')];const secs=[...content.querySelectorAll('section')];
+ if(!v){content.querySelectorAll('.body>*').forEach(c=>c.hidden=false);subs.forEach(s=>s.hidden=false);secs.forEach(s=>s.hidden=false);count.textContent='';return}
+ let hits=0;secs.forEach(sec=>{let any=false;const parts=sec.querySelectorAll('.sub');
+  if(!parts.length){const m=sec.textContent.toLowerCase().includes(v);sec.hidden=!m;any=m}
+  parts.forEach(s=>{const m=s.textContent.toLowerCase().includes(v);s.hidden=!m;if(m)any=true});
+  [...sec.querySelector('.body').children].filter(c=>!c.classList.contains('sub')).forEach(c=>c.hidden=!c.textContent.toLowerCase().includes(v));
+  sec.hidden=!any;if(any)sec.classList.remove('closed')});
+ const w=document.createTreeWalker(content,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentNode.closest('[hidden]')||!n.nodeValue.toLowerCase().includes(v)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+ const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+ nodes.forEach(n=>{const t=n.nodeValue,lo=t.toLowerCase();let i=0,j,frag=document.createDocumentFragment();while((j=lo.indexOf(v,i))>-1){frag.append(t.slice(i,j));const m=document.createElement('mark');m.textContent=t.slice(j,j+v.length);frag.append(m);i=j+v.length;hits++}frag.append(t.slice(i));n.replaceWith(frag)});
+ count.textContent=hits?hits+' matches':'No matches';const first=content.querySelector('mark');if(first)first.scrollIntoView({block:'center'})}
+q.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,250)});
+}
+</script>
+
+</body>
+</html>
