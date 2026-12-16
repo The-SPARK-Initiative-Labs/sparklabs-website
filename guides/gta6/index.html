@@ -139,7 +139,7 @@ const skyRO=new ResizeObserver(drawSky);skyRO.observe(sky);
 
 const slug=t=>t.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 const store={get(k){try{return JSON.parse(localStorage.getItem('gta6rob')||'{}')[k]}catch(e){return undefined}},set(k,v){try{const o=JSON.parse(localStorage.getItem('gta6rob')||'{}');if(v)o[k]=1;else delete o[k];localStorage.setItem('gta6rob',JSON.stringify(o))}catch(e){}}};
-const SHORT={'s-0':'Quick start','s-1':'Rules','s-2':'Tools & unlocks','s-3':'Selling','s-4':'Stores & jewelry','s-5':'Banks & vaults','s-6':'Gang hideouts','s-7':'Cars','s-8':'Houses & loot','s-9':'Unconfirmed'};
+const SHORT={'s-0':'Quick start','s-1':'Rules','s-2':'Tools & unlocks','s-3':'Selling','s-4':'Stores & jewelry','s-5':'Banks & vaults','s-6':'Gang hideouts','s-7':'Cars','s-8':'Houses & loot','s-9':'Unconfirmed','s-10':'Tips & tricks'};
 const CHECK=['4.3','4.4','4.5','5.1','5.2','6.1','6.2','7.3','7.4','7.5'];
 const content=document.getElementById('content');
 

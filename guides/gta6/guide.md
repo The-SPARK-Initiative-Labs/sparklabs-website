@@ -20,6 +20,7 @@
 - **7. Stealing Cars:** buyers and trackers, free supercars, Randy's list, Moses's jobs, showrooms, registering, impounds, haul vehicles
 - **8. World Loot:** houses, trunks, street crime, SCOOP containers, trains, loot boxes, treasure, cards
 - **9. Still Unconfirmed**
+- **10. Tips & Tricks:** 30+ tricks from Casp's video, with timestamps
 
 ---
 
@@ -1068,3 +1069,131 @@ Nobody has published a test or a clear answer for these yet. The guide uses the 
 - **Train robbery:** a deputy boards vs police wait at the next station.
 - **Gold Blammer prerequisite:** after Payday Loans Jobs vs after the first Jewelry Job.
 - **Garage-pickup fencing unlock.**
+
+---
+
+## 10. Tips & Tricks (from Casp's video)
+
+These 30+ tricks come from one creator, **Casp**, after 328 hours in GTA 6: **[watch the video](https://youtu.be/WhNZBLk2bvQ)**. Each tip links to its timestamp. They're one player's findings, not cross-checked like the rest of this guide, and glitch-style tricks may get patched. Where a tip matches or contradicts our research, it says so.
+
+### 10.1 Cars
+- **Key Cloner bypass** ([0:15](https://youtu.be/WhNZBLk2bvQ?t=15)), for when you don't have the Key Cloner yet:
+  1. Tow the car to any gas station with a winch truck or a street tow truck.
+  2. Unhook it and drive the tow truck away.
+  3. Break the window to get in.
+  4. Get out, use the pump → **Services → Repair**. You spawn inside with the engine running.
+  5. Register it at a Pay 'n' Spray.
+- **Car meet** ([4:23](https://youtu.be/WhNZBLk2bvQ?t=263)): by the **Ferris wheel in Vice City**, usually in the afternoon. It's packed with heavily modded exotics, tuners and muscle cars. Steal one and register it.
+- **Air suspension on any car** ([4:47](https://youtu.be/WhNZBLk2bvQ?t=287)):
+  1. At Vice Auto Customs → **Wheel Kits**, apply the **Dropped** or **Cambered** stance.
+  2. After you leave, hold **D-pad Left** for vehicle settings.
+  3. Use the **Airbag Suspension** toggle to drop or lift the car.
+- **Drift turn radius on any setup** ([5:13](https://youtu.be/WhNZBLk2bvQ?t=313)): apply the **Drift Setup**, then apply a different wheel kit at any mod shop. The bigger turn radius stays.
+- **Launch a car with nobody in it** ([6:09](https://youtu.be/WhNZBLk2bvQ?t=369)):
+  1. Do a burnout (hold **LT + RT**).
+  2. **Double-tap exit.** The car keeps driving the way it faced.
+  3. Stick bombs on it for a bigger entrance.
+
+  Aim it at a hideout: the gang gets distracted, cops show up and fight them, and you loot once it's clear.
+- **Free car from street races** ([6:43](https://youtu.be/WhNZBLk2bvQ?t=403)): accept a random-event race. Win or lose, the driver confronts you at the finish. Take him out and the car is yours.
+- **Win every street race** ([6:58](https://youtu.be/WhNZBLk2bvQ?t=418)): stay back, don't try to pass anyone until about 90% of the way through, then hit **nitrous at the second-to-last checkpoint**. The AI can't react in time.
+- **Reset a flipped car** ([7:30](https://youtu.be/WhNZBLk2bvQ?t=450)): reset it while in Focus. It's just as fast.
+- **Randy deliveries in perfect condition** ([14:49](https://youtu.be/WhNZBLk2bvQ?t=889)):
+  1. Bring your partner and clone the key, but **don't start the car**.
+  2. Hold **D-pad Right** → tell your partner to wait in the car.
+  3. Get out, mark Randy's shop on the map, and call a **RydeMe**.
+  4. Get in the ride, hold **D-pad Right** → tell your partner to follow, then fast-travel the ride.
+  5. Your partner arrives right behind you with the car in near-perfect condition.
+
+  Advanced trackers are disabled near Randy's, and the gas station diagonally across the street repairs the car (matches 7.1).
+- **Rare cars on tow trucks** ([15:33](https://youtu.be/WhNZBLk2bvQ?t=933)): tow trucks often carry modded, rare cars. Cut the truck off, pull the driver out, climb onto the bed, get in the strapped car, start it, unhook it and drive off.
+
+### 10.2 Money and fences
+- **Bank vault with no heat** ([1:27](https://youtu.be/WhNZBLk2bvQ?t=87)), for late Ch4 when vaults unlock:
+  1. **Find a van.** Buy Yasmani's tip, or spot a green-and-white Gruppe 6 van. Focus shows trail lines to follow, and the van has a set route.
+  2. **Gear up.** Have a jacket, a hat and armor with you or in the car, but **not on**.
+  3. **Get in.** While the van guard opens the vault, Snap Gun the side door. That alerts no one. Take out any guard who sees you in the back rooms.
+  4. **Trip the alarm on purpose.** Stepping into the vault sets it off. Throw a sticky bomb or grenade inside first: it opens all the deposit boxes.
+  5. **Hide.** Run to the bank's **washroom** (find it beforehand; every bank's layout differs). Close the door and **stand, not crouch, in the corner behind it.** Police and SWAT sweep every room, the washroom too, but miss that corner.
+  6. **Wait.** Listen to the radio. After about **3 minutes** police and SWAT leave and only the security guards are left.
+  7. **Loot.** Go back into the vault (take out a guard if one's blocking it) and fill your bags. **Call your partner in.** They don't raise any alarm, and you can hand them two bags. Loot every deposit box around the room.
+  8. **Get out clean.** Walk to your car, parked in the nearby garage or the back alley. Stash the bags, change clothes in the loadout, and you have **no heat**.
+
+  A garage's top floor usually has a ramp you can drive off for an easy exit.
+
+  This **contradicts our research (5.2)**, which says a vault always means 4 stars. It's one player's method and may be patched, so treat it as worth trying, not guaranteed.
+- **Tyrone pays the highest rate** ([7:39](https://youtu.be/WhNZBLk2bvQ?t=459)):
+  1. Tyrone gives you **Kitty Litter labs**: 20 in Vice City, marked by **pink smoke from the rooftops**. Destroy **15–20** of them. Ignite the jerry can inside, or stick a bomb on it and detonate as you drive off, which alerts no one.
+  2. That unlocks **"Shut Down the Labs."** Finish it.
+  3. Then visit him at his apartment. You get his **unique SMG**.
+  4. As you leave, he texts that he now pays the **highest** rate.
+- **Yasmani pays the highest rate** ([8:35](https://youtu.be/WhNZBLk2bvQ?t=515)):
+  1. Buy his tips and do about **3 each of ATMs, jewelry stores and banks**, then call him.
+  2. That unlocks **"Steal the Crowex Watch."** It's in one of three jewelry stores near each other; for Casp it was **Roval Jewelry**.
+  3. Bring him the watch and your jewelry **in person**.
+  4. After the cutscene, his **jewelry and marked bills** rates read **highest**.
+
+  These "highest" tiers sit above the "High" in Section 3.
+
+### 10.3 Robbing smarter
+- **Max Jason and Lucia's relationship in under 5 minutes** ([0:51](https://youtu.be/WhNZBLk2bvQ?t=51)):
+  1. At **Quick Buck, La Perle** (a payday loan store), go with your partner to the back door.
+  2. Break open the safe, take the marked bills, disable the alarm.
+  3. Run out the back and **touch the grass**. A heart icon pops up.
+  4. Run back in and out again. Repeat until the relationship maxes out.
+
+  Do it after **Credit Check**, or the bills' dye packs go off.
+- **Make people leave a building** ([10:18](https://youtu.be/WhNZBLk2bvQ?t=618)):
+  - Drop a dead animal (an iguana, say, carried in your trunk) in the middle of the place.
+  - Lock on with **LT** and just stare at someone until they leave.
+  - Blow a sticky bomb **200–300 ft away**. People flee, and the cops may go to the blast instead.
+- **Cameras** ([11:09](https://youtu.be/WhNZBLk2bvQ?t=669)):
+  - A **green light** means you're fine.
+  - It turns **red** the moment you do something wrong (even picking up a wallet), and the camera icon appears.
+  - **Round glass dome cameras** are often **cloud**. Shoot them before they turn red.
+
+  Matches 1.1.
+- **Find the safe code** ([11:52](https://youtu.be/WhNZBLk2bvQ?t=712)): in Focus, the person with the code shows **green**. Threaten them, or knock them out and loot the body. Matches 4.0.
+- **Lure guards with a flashlight** ([13:54](https://youtu.be/WhNZBLk2bvQ?t=834)): shine a weapon flashlight where you want a guard to walk. It draws less attention than a whistle and works in daytime too. It may take a couple of tries.
+- **Brass knuckles** ([9:21](https://youtu.be/WhNZBLk2bvQ?t=561)): one-hit takedowns that **never count as kills**, even on innocent NPCs, so your Criminal Profile stays clean. You may briefly see a purple "violent" icon, but the robbery still ends as non-lethal.
+  - **Free pair:** **Irons Building Supply**, 2nd floor, on the table in the middle of the room. You lose these if you die.
+  - **Permanent pair:** **Big Shots, Hamlet**, Melee tab, **$85**, after the Ch4 mission **"Headliners."** A baton is sold there too.
+- **Fix your Criminal Profile fast** ([16:29](https://youtu.be/WhNZBLk2bvQ?t=989)):
+  - From high ground at a hideout, use a **suppressed, scoped** weapon in Focus and shoot the **yellow spots**. Each one drops a guard without killing him.
+  - Or break into a cheap store's back room, disable the alarm, destroy the footage, and walk out without touching anyone.
+- **Snap Gun in Focus** ([17:18](https://youtu.be/WhNZBLk2bvQ?t=1038)): pick the lock while in Focus. It's almost as fast and buys time if someone sees you.
+- **Doors without explosives** ([17:33](https://youtu.be/WhNZBLk2bvQ?t=1053)): on doors that won't take the Snap Gun, kick a couple of times. Whoever's inside comes to open it, and you push your way in.
+
+### 10.4 Escaping the cops
+- **Compass trick** ([17:59](https://youtu.be/WhNZBLk2bvQ?t=1079)), Casp's go-to:
+  1. Keep the compass on screen. While you're wanted it flashes red and blue.
+  2. Watch for a **black gap** in it. That's where there are no police.
+  3. Drive toward the gap. It widens until you've escaped.
+- **Parking garages** ([12:09](https://youtu.be/WhNZBLk2bvQ?t=729)):
+  1. Go in. Your stars turn light gray.
+  2. Climb a few levels.
+  3. **Slim Jim** a parked car, start it, then **turn the engine off**.
+  4. Hold **B** to hide in it. Police won't see or hear you.
+
+  Elevators (in garages or hotels) also buy time, and there are always several exits.
+- **Hide in plain sight**:
+  - Lock onto your partner and **hold the kiss button**. While you hug or kiss, your minimap icon goes gray, which means hidden.
+  - **Bushes** do the same.
+  - So does holding **B** for **rest mode**.
+- **Cop tells you to leave a crime scene**: talk to him to defuse it. If you run instead, he comes after you.
+- **Dumpster Lawyer** ([16:06](https://youtu.be/WhNZBLk2bvQ?t=966)): run past dumpsters while wanted and he may pop out.
+  - **1st time:** legal advice.
+  - **2nd time:** jump in and your **wanted level is gone**.
+  - **3rd time:** if you're carrying a stash bag, give him jewelry and he gives you the unique **Dumpster K17 MCD** automatic pistol.
+- **Trains** ([17:41](https://youtu.be/WhNZBLk2bvQ?t=1061)): hop on a passing train to escape. Trains also carry orange **SCOOP containers** you can cut open (8.4).
+
+### 10.5 Free gear and everyday
+- **Best free armory** ([3:51](https://youtu.be/WhNZBLk2bvQ?t=231)):
+  1. Find the warehouse with a **blue door just north of Hamlet**. The exact spot is on the map in the video.
+  2. With Jason and Lucia together, **switch characters at the door** a few times until it opens.
+  3. Inside: a **quad bike**, and a white room with fully kitted weapons, explosives, ammo, adrenaline and armor vests. Take as much as you want.
+- **Free adrenaline at fire stations** ([14:17](https://youtu.be/WhNZBLk2bvQ?t=857)): usually empty, with **two first-aid boxes**, one on each side.
+- **Tidy your trunk weapons** ([5:36](https://youtu.be/WhNZBLk2bvQ?t=336)): at an Ammu-Nation with a weapon locker, choose **"Remove from trunk"** (eye-with-a-slash icon) on the guns you don't use.
+- **Skip the eating animation** ([15:51](https://youtu.be/WhNZBLk2bvQ?t=951)): with an item in each hand, pull out your phone. You eat the item instantly and get its buff.
+- **Keeping a fitness level** ([14:33](https://youtu.be/WhNZBLk2bvQ?t=873)): Casp says to skip protein after a workout. Protein speeds recovery, so you'd have to work out twice as often to hold the level. Our research (Section 1 / Ch3 workout notes) only says protein shortens the wait to the next workout.
+- **Ch4 hotel shortcut** ([3:35](https://youtu.be/WhNZBLk2bvQ?t=215)): skip the main entrance. Go right to two wooden doors, then left to a side entrance. It saves about 18 seconds to the elevator.
